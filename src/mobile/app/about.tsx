@@ -18,7 +18,7 @@ const FEATURES: { icon: keyof typeof Ionicons.glyphMap; text: string }[] = [
 const PROJECT: { label: string; value: string }[] = [
   { label: 'Trường', value: 'Trường Đại học Kiến trúc Đà Nẵng' },
   { label: 'Sinh viên thực hiện', value: 'Cao Lê Huy' },
-  { label: 'Giảng viên hướng dẫn', value: 'Lâm Tùng Giang' },
+  { label: 'Giảng viên hướng dẫn', value: 'TS. Lâm Tùng Giang' },
   { label: 'Năm thực hiện', value: '2026' },
 ];
 

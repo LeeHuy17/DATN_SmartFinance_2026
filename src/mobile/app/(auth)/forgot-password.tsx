@@ -42,19 +42,20 @@ export default function ForgotPasswordScreen() {
       step={1}
       icon="lock-closed-outline"
       title="Khôi phục mật khẩu"
-      subtitle="Vui lòng nhập Email hoặc Số điện thoại đã đăng ký để nhận mã xác thực."
+      subtitle="Vui lòng nhập Email đã đăng ký để nhận 
+      mã xác thực."
     >
       <View style={styles.form}>
         <TextField
-          label="Email hoặc số điện thoại"
+          label="Email"
           value={identifier}
           onChangeText={(text) => {
             setIdentifier(text);
             if (error) setError(null);
           }}
-          placeholder="ten@example.com hoặc 09xxxxxxxx"
+          placeholder="ten@example.com"
           error={error}
-          hint="Hệ thống tự nhận diện đó là email hay số điện thoại."
+          hint="Hệ thống tự nhận diện đó là email."
           keyboardType="email-address"
           autoCapitalize="none"
           autoComplete="email"
